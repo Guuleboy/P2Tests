@@ -1,0 +1,28 @@
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\bin\Debug\net8.0\MSO.exe
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\bin\Debug\net8.0\MSO.deps.json
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\bin\Debug\net8.0\MSO.runtimeconfig.json
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\bin\Debug\net8.0\MSO.dll
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\bin\Debug\net8.0\MSO.pdb
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\MSO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\MSO.AssemblyInfoInputs.cache
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\MSO.AssemblyInfo.cs
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\MSO.csproj.CoreCompileInputs.cache
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\MSO.dll
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\refint\MSO.dll
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\MSO.pdb
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\MSO.genruntimeconfig.cache
+C:\Users\tomhu\OneDrive\Documents\Universiteit Utrecht Informatica\Visual Studios Opdrachten\VS\P2Tests\MSO\obj\Debug\net8.0\ref\MSO.dll
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\bin\Debug\net8.0\MSO.exe
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\bin\Debug\net8.0\MSO.deps.json
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\bin\Debug\net8.0\MSO.runtimeconfig.json
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\bin\Debug\net8.0\MSO.dll
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\bin\Debug\net8.0\MSO.pdb
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\MSO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\MSO.AssemblyInfoInputs.cache
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\MSO.AssemblyInfo.cs
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\MSO.csproj.CoreCompileInputs.cache
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\MSO.dll
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\refint\MSO.dll
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\MSO.pdb
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\MSO.genruntimeconfig.cache
+C:\Users\juliu\OneDrive\DESKTOP PC\Desktop\UU\UU Jaar 2\MSO\P2Tests\P2Tests\MSO\obj\Debug\net8.0\ref\MSO.dll
